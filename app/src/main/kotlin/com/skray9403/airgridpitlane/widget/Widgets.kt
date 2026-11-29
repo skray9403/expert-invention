@@ -9,6 +9,7 @@ import androidx.glance.GlanceModifier
 import androidx.glance.LocalSize
 import androidx.glance.action.ActionParameters
 import androidx.glance.action.clickable
+import androidx.glance.background
 import androidx.glance.appwidget.GlanceAppWidget
 import androidx.glance.appwidget.GlanceAppWidgetReceiver
 import androidx.glance.appwidget.SizeMode
@@ -150,7 +151,7 @@ private fun AirQualityContent(context: Context, expanded: Boolean) {
                     style = TextStyle(
                         color = WidgetColors.onSurface,
                         fontSize = 14.sp,
-                        fontWeight = FontWeight.SemiBold
+                        fontWeight = FontWeight.Medium
                     )
                 )
                 Spacer(GlanceModifier.height(3.dp))
@@ -208,7 +209,7 @@ private fun RowScope.AqiCityPanel(city: CityAirReading, showSource: Boolean) {
             style = TextStyle(
                 color = WidgetColors.onSurface,
                 fontSize = 11.sp,
-                fontWeight = FontWeight.SemiBold
+                fontWeight = FontWeight.Medium
             )
         )
         Spacer(GlanceModifier.height(7.dp))
@@ -762,7 +763,7 @@ private fun FeaturedRaceCard(race: F1Race) {
                 style = TextStyle(
                     color = WidgetColors.accent,
                     fontSize = 11.sp,
-                    fontWeight = FontWeight.SemiBold
+                    fontWeight = FontWeight.Medium
                 )
             )
         }
@@ -789,7 +790,7 @@ private fun RowScope.SessionSummaryTile(session: F1Session) {
             style = TextStyle(
                 color = WidgetColors.onSurface,
                 fontSize = 9.sp,
-                fontWeight = FontWeight.SemiBold
+                fontWeight = FontWeight.Medium
             )
         )
         Spacer(GlanceModifier.height(2.dp))
@@ -834,7 +835,7 @@ private fun RaceAgendaRow(race: F1Race, wide: Boolean) {
                 style = TextStyle(
                     color = WidgetColors.onSurface,
                     fontSize = 12.sp,
-                    fontWeight = FontWeight.SemiBold
+                    fontWeight = FontWeight.Medium
                 )
             )
             Text(
