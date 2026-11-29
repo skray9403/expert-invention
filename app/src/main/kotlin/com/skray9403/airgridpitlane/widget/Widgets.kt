@@ -171,7 +171,7 @@ private fun AqiCityTile(city: CityAirReading, showSource: Boolean, compact: Bool
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalAlignment = Alignment.CenterVertically
     ) {
-        Text(city.city, style = TextStyle(color = WidgetColors.onSurface, fontSize = 11.sp, fontWeight = FontWeight.SemiBold))
+        Text(city.city, style = TextStyle(color = WidgetColors.onSurface, fontSize = 11.sp, fontWeight = FontWeight.Medium))
         Spacer(GlanceModifier.height(5.dp))
         val badgeSize = if (compact) 42.dp else 50.dp
         Box(modifier = GlanceModifier.size(badgeSize).circleSurface(aqiContainer(value)), contentAlignment = Alignment.Center) {
@@ -313,7 +313,7 @@ private fun SessionPill(session: F1Session) {
         modifier = GlanceModifier.defaultWeight().softTile(13.dp).padding(horizontal = 5.dp, vertical = 7.dp),
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
-        Text(session.name.shortName(), style = TextStyle(color = WidgetColors.onSurface, fontSize = 9.sp, fontWeight = FontWeight.SemiBold))
+        Text(session.name.shortName(), style = TextStyle(color = WidgetColors.onSurface, fontSize = 9.sp, fontWeight = FontWeight.Medium))
         Text(time, style = TextStyle(color = WidgetColors.muted, fontSize = 8.sp))
     }
     Spacer(GlanceModifier.width(4.dp))
@@ -390,7 +390,7 @@ private fun RaceAgendaRow(race: F1Race, wide: Boolean) {
         }
         Spacer(GlanceModifier.width(8.dp))
         Column(modifier = GlanceModifier.defaultWeight()) {
-            Text(race.name, style = TextStyle(color = WidgetColors.onSurface, fontSize = 12.sp, fontWeight = FontWeight.SemiBold))
+            Text(race.name, style = TextStyle(color = WidgetColors.onSurface, fontSize = 12.sp, fontWeight = FontWeight.Medium))
             Text("${race.locality} · ${race.country}", style = TextStyle(color = WidgetColors.muted, fontSize = 9.sp))
             if (!wide) Text(F1Repository.dateRange(race), style = TextStyle(color = WidgetColors.muted, fontSize = 9.sp))
         }
