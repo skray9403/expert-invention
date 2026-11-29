@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">AirGrid · Pitlane</string>
+    <string name="aqi_widget_name">Delhi NCR air quality</string>
+    <string name="next_race_widget_name">F1 next race</string>
+    <string name="season_widget_name">F1 season calendar</string>
+    <string name="widget_description">Live air-quality readings or Formula 1 schedule at a glance.</string>
+</resources>
