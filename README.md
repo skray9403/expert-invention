@@ -1,24 +1,25 @@
-# Widgets · AirGrid + Pitlane
+# Widgets: AirGrid + Pitlane
 
-Native Android home-screen widgets built with Kotlin, Jetpack Compose, Material 3 and Jetpack Glance.
+Native Android home-screen widgets written in Kotlin with Jetpack Glance and a Material 3-inspired visual system.
 
 ## Widget families
 
-- AQI for Delhi, Gurugram and Faridabad.
-- AQI source comparison.
-- Formula 1 next-race countdown.
-- Formula 1 season calendar.
+- **Air quality:** Delhi, Gurugram and Faridabad, with provider and model readings clearly attributed.
+- **F1:** next-race countdown and season calendar.
 
-See the application source and setup instructions in this repository. API credentials are entered on-device and encrypted using Android Keystore; no provider keys are committed.
+Widget content is implemented in Kotlin using Jetpack Glance. Android XML resources are used only for required AppWidgetProvider metadata, not for visual layouts.
 
 ## Build
 
-GitHub Actions builds a debug APK on pushes to `main`. The APK is uploaded as a workflow artifact.
+A push to `main` or a manual workflow dispatch builds a debug APK using JDK 17, Android SDK 36 and Gradle 8.13. The APK is published as a GitHub Actions artifact named `airgrid-pitlane-debug`.
 
-For local development, use JDK 17, Android SDK 36 and Gradle 8.13:
+The complete Android project is stored in `AirGridPitlane-source.tar.gz`. Extract it, then run:
 
 ```sh
+cd AirGridPitlane
 gradle assembleDebug
 ```
 
-The Android launcher widget provider declarations live in `app/src/main/res/xml`. Visual widget layouts are implemented in Kotlin using Jetpack Glance, not XML layout files.
+## Data and privacy
+
+Provider credentials are configured on-device and should never be committed. AQI provider values retain their provider attribution; OpenAQ PM2.5 concentration is not mislabeled as an AQI score.
