@@ -20,8 +20,8 @@ import androidx.glance.layout.Alignment
 import androidx.glance.layout.Box
 import androidx.glance.layout.Column
 import androidx.glance.layout.Row
+import androidx.glance.layout.RowScope
 import androidx.glance.layout.Spacer
-import androidx.glance.layout.defaultWeight
 import androidx.glance.layout.fillMaxSize
 import androidx.glance.layout.fillMaxWidth
 import androidx.glance.layout.height
@@ -164,7 +164,7 @@ private fun AqiCityRow(city: CityAirReading, expanded: Boolean) {
 }
 
 @Composable
-private fun AqiCityTile(city: CityAirReading, showSource: Boolean, compact: Boolean) {
+private fun RowScope.AqiCityTile(city: CityAirReading, showSource: Boolean, compact: Boolean) {
     val value = city.primaryAqi()
     Column(
         modifier = GlanceModifier.defaultWeight().roundedTile(16.dp).padding(horizontal = 5.dp, vertical = 8.dp),
@@ -306,7 +306,7 @@ private fun ExpandedRaceLayout(race: F1Race, showSessions: Boolean) {
 }
 
 @Composable
-private fun SessionPill(session: F1Session) {
+private fun RowScope.SessionPill(session: F1Session) {
     val time = session.instant?.atZone(ZoneId.systemDefault())
         ?.format(DateTimeFormatter.ofPattern("EEE HH:mm", Locale.getDefault())) ?: "TBA"
     Column(
