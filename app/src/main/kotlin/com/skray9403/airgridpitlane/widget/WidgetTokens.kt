@@ -7,26 +7,26 @@ import androidx.compose.ui.unit.dp
 import androidx.glance.GlanceModifier
 import androidx.glance.background
 import androidx.glance.appwidget.cornerRadius
-import androidx.glance.color.ColorProvider
+import androidx.glance.unit.ColorProvider
 
 /** Shared Material You-inspired tokens for every widget family. */
 internal object WidgetColors {
-    val background = ColorProvider(day = Color(0xFFF7F5FC), night = Color(0xFF17181B))
-    val surface = ColorProvider(day = Color(0xFFFFFFFF), night = Color(0xFF24262A))
-    val surfaceLow = ColorProvider(day = Color(0xFFF0EDF6), night = Color(0xFF202226))
-    val surfaceHigh = ColorProvider(day = Color(0xFFE8E4F0), night = Color(0xFF303238))
-    val onSurface = ColorProvider(day = Color(0xFF1B1B20), night = Color(0xFFE7E3EA))
-    val muted = ColorProvider(day = Color(0xFF62616A), night = Color(0xFFB8B6C0))
-    val accent = ColorProvider(day = Color(0xFF51458A), night = Color(0xFFD0C4FF))
-    val accentContainer = ColorProvider(day = Color(0xFFE8E1FF), night = Color(0xFF38304F))
-    val outline = ColorProvider(day = Color(0xFFDAD6E2), night = Color(0xFF41434A))
+    val background = androidx.glance.color.ColorProvider(day = Color(0xFFF7F5FC), night = Color(0xFF17181B))
+    val surface = androidx.glance.color.ColorProvider(day = Color(0xFFFFFFFF), night = Color(0xFF24262A))
+    val surfaceLow = androidx.glance.color.ColorProvider(day = Color(0xFFF0EDF6), night = Color(0xFF202226))
+    val surfaceHigh = androidx.glance.color.ColorProvider(day = Color(0xFFE8E4F0), night = Color(0xFF303238))
+    val onSurface = androidx.glance.color.ColorProvider(day = Color(0xFF1B1B20), night = Color(0xFFE7E3EA))
+    val muted = androidx.glance.color.ColorProvider(day = Color(0xFF62616A), night = Color(0xFFB8B6C0))
+    val accent = androidx.glance.color.ColorProvider(day = Color(0xFF51458A), night = Color(0xFFD0C4FF))
+    val accentContainer = androidx.glance.color.ColorProvider(day = Color(0xFFE8E1FF), night = Color(0xFF38304F))
+    val outline = androidx.glance.color.ColorProvider(day = Color(0xFFDAD6E2), night = Color(0xFF41434A))
 
-    val good = ColorProvider(day = Color(0xFFD8EBDD), night = Color(0xFF294536))
-    val moderate = ColorProvider(day = Color(0xFFFFEAB5), night = Color(0xFF4B3D1A))
-    val sensitive = ColorProvider(day = Color(0xFFFFDCC2), night = Color(0xFF533821))
-    val unhealthy = ColorProvider(day = Color(0xFFF8D6D8), night = Color(0xFF512C32))
-    val veryUnhealthy = ColorProvider(day = Color(0xFFEADCF5), night = Color(0xFF41314F))
-    val hazardous = ColorProvider(day = Color(0xFFE9D4C9), night = Color(0xFF4C3025))
+    val good = androidx.glance.color.ColorProvider(day = Color(0xFFD8EBDD), night = Color(0xFF294536))
+    val moderate = androidx.glance.color.ColorProvider(day = Color(0xFFFFEAB5), night = Color(0xFF4B3D1A))
+    val sensitive = androidx.glance.color.ColorProvider(day = Color(0xFFFFDCC2), night = Color(0xFF533821))
+    val unhealthy = androidx.glance.color.ColorProvider(day = Color(0xFFF8D6D8), night = Color(0xFF512C32))
+    val veryUnhealthy = androidx.glance.color.ColorProvider(day = Color(0xFFEADCF5), night = Color(0xFF41314F))
+    val hazardous = androidx.glance.color.ColorProvider(day = Color(0xFFE9D4C9), night = Color(0xFF4C3025))
 }
 
 /**
